@@ -11,6 +11,7 @@ command -v jq >/dev/null || { echo "build: missing jq" >&2; exit 1; }
 "$root/tools/sync-core.sh" --check
 
 rm -rf "$out"; mkdir -p "$out/templates"
+cp "$root/site/og-image.png" "$out/og-image.png"
 repo="https://github.com/Szmelc-INC/Deployments"
 
 # documents in reading order
